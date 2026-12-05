@@ -1,6 +1,6 @@
 # OrbitTab 🚀
 
-**Version 1.5.4** — Turn every new Chrome tab into your personal digital cockpit.
+**Version 1.5.5** — Turn every new Chrome tab into your personal digital cockpit.
 
 [English](#english) | [日本語](#japanese)
 
@@ -30,7 +30,7 @@ Official Chrome Web Store listing:
 👉 **[Install OrbitTab](https://chromewebstore.google.com/detail/orbittab/dmaobemdkkijdjgeefanfaffglbokkde)**
 
 Landing page:  
-👉 **[OrbitTab LP](https://orbit-lp-sigma.vercel.app/)**
+👉 **[OrbitTab LP](https://k-techlab.com/orbittab/)**
 
 ### 🛠 How to Use
 
@@ -84,7 +84,7 @@ This software is provided **as is**, without warranty of any kind. The developer
 ## 日本語
 
 **新しいタブを、自分専用のデジタル管制塔に。**  
-OrbitTab は Chrome の新規タブをカスタマイズ可能なコクピットに置き換えます。ブックマーク BOX・付箋・AI サイドパネル・カレンダー・背景画像まで、ひとつの画面にまとめられます（**v1.5.4**）。
+OrbitTab は Chrome の新規タブをカスタマイズ可能なコクピットに置き換えます。ブックマーク BOX・付箋・AI サイドパネル・カレンダー・背景画像まで、ひとつの画面にまとめられます（**v1.5.5**）。
 
 ### ✨ 主な特徴
 
@@ -104,7 +104,7 @@ Chrome ウェブストア：
 👉 **[OrbitTab をインストール](https://chromewebstore.google.com/detail/orbittab/dmaobemdkkijdjgeefanfaffglbokkde)**
 
 LP：  
-👉 **[OrbitTab LP](https://orbit-lp-sigma.vercel.app/)**
+👉 **[OrbitTab LP](https://k-techlab.com/orbittab/)**
 
 ### 🛠 使い方
 
@@ -157,11 +157,12 @@ OrbitTab/
 ## 🔗 Links
 
 * **Chrome Web Store:** [OrbitTab](https://chromewebstore.google.com/detail/orbittab/dmaobemdkkijdjgeefanfaffglbokkde)
-* **Landing Page:** [OrbitTab LP](https://orbit-lp-sigma.vercel.app/)
-* **Developer / Studio:** [K-Tech Studio](https://github.com/crossbeat461-a11y)
+* **Landing Page:** [OrbitTab LP](https://k-techlab.com/orbittab/)
+* **K-Tech Lab:** [k-techlab.com](https://k-techlab.com/)
+* **GitHub:** [crossbeat461-a11y](https://github.com/crossbeat461-a11y)
 * **Buy Me a Coffee:** [k_tech_studio](https://buymeacoffee.com/k_tech_studio)
 
 ---
 
-© 2026 OrbitTab / K-Tech Studio.  
+© 2026 OrbitTab / K-Tech Lab.  
 Built as a Chrome Manifest V3 new-tab extension.
