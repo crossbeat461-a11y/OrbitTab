@@ -1,6 +1,6 @@
 # OrbitTab 🚀
 
-**Version 1.5.5** — Turn every new Chrome tab into your personal digital cockpit.
+**Version 1.5.6** — Turn every new Chrome tab into your personal digital cockpit.
 
 [English](#english) | [日本語](#japanese)
 
@@ -84,7 +84,7 @@ This software is provided **as is**, without warranty of any kind. The developer
 ## 日本語
 
 **新しいタブを、自分専用のデジタル管制塔に。**  
-OrbitTab は Chrome の新規タブをカスタマイズ可能なコクピットに置き換えます。ブックマーク BOX・付箋・AI サイドパネル・カレンダー・背景画像まで、ひとつの画面にまとめられます（**v1.5.5**）。
+OrbitTab は Chrome の新規タブをカスタマイズ可能なコクピットに置き換えます。ブックマーク BOX・付箋・AI サイドパネル・カレンダー・背景画像まで、ひとつの画面にまとめられます（**v1.5.6**）。
 
 ### ✨ 主な特徴
 
