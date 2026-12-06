@@ -22,7 +22,7 @@ OrbitTab replaces Chrome’s default new tab with a customizable cockpit: bookma
 * **Google Calendar** — Quick open from the toolbar.
 * **Custom background** — Set your own image; it also applies to the built-in guide page.
 * **Privacy-friendly** — Layout, notes, and background stay in local browser storage.
-* **Support** — Toolbar ☕ opens [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio).
+* **Support** — Toolbar ☕ opens [Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab).
 
 ### 📥 Installation
 
@@ -96,7 +96,7 @@ OrbitTab は Chrome の新規タブをカスタマイズ可能なコクピット
 * **Google カレンダー** — ワンクリックで開く。
 * **背景カスタム** — お気に入り画像を設定（ガイドページにも反映）。
 * **ローカル完結** — レイアウトやメモはブラウザ内に保存。
-* **サポート** — 右下の ☕ から [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio) を開けます。
+* **サポート** — 右下の ☕ から [Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab) を開けます。
 
 ### 📥 インストール
 
@@ -160,7 +160,7 @@ OrbitTab/
 * **Landing Page:** [OrbitTab LP](https://k-techlab.com/orbittab/)
 * **K-Tech Lab:** [k-techlab.com](https://k-techlab.com/)
 * **GitHub:** [crossbeat461-a11y](https://github.com/crossbeat461-a11y)
-* **Buy Me a Coffee:** [k_tech_studio](https://buymeacoffee.com/k_tech_studio)
+* **Buy Me a Coffee:** [k_tech_lab](https://buymeacoffee.com/k_tech_lab)
 
 ---
 
